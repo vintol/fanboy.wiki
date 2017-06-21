@@ -1,6 +1,3 @@
-Sites
-=====
-
 List of supported Websites : 99 Total 07/06/2017
 
 
