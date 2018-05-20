@@ -1,5 +1,7 @@
-List of supported Websites : 99 Total 07/06/2017
+List of supported Websites 
+--------
 
+> Total 108 :100: : 20/05/2018
 
 | Celebrity | Website |
 |:---------:|:-------:|
@@ -16,18 +18,26 @@ List of supported Websites : 99 Total 07/06/2017
 |AshleyG|[ashleygreenefans.org](http://ashleygreenefans.org/gallery/)
 |BarR|[barrefaelionline.com](http://gallery.barrefaelionline.com/)
 |BarbaraP|[b-palvin.net](http://b-palvin.net/gallery/)
+|BarbaraP|[barbara-palvin.sosugary.org](http://barbara-palvin.sosugary.org/)
 |BehatiP|[behati-prinsloo.us](http://behati-prinsloo.us/gallery/)
 |BellaH|[bella-hadid.fans.bz](http://bella-hadid.fans.bz/gallery/)
+|BellaH|[bellahadid.org](http://bellahadid.org/gallery/)
+|BellaH|[bellahadid.sosugary.org](http://bellahadid.sosugary.org/)
 |BellaT|[bella-images.org](http://bella-images.org/)
 |BellaT|[bella-thorne.com](http://bella-thorne.com/gallery/)
 |BellaT|[bellathornefrance.net](http://bellathornefrance.net/)
 |BellaT|[bella-thorne.org](http://bella-thorne.org/gallery/)
 |BellaT|[bellathorne.net](http://www.bellathorne.net/photos/)
+|Beyonce|[beyonceonline.org](http://beyonceonline.org/gallery/)
 |CandiceS|[divinecandice.com](http://divinecandice.com/photos/)
+|CandiceS|[candiceswanepoel.com.br](http://candiceswanepoel.com.br/galeria/)
 |CandiceS|[swanepoel-candice.com](http://swanepoel-candice.com/pictures/)
+|CaraD|[cara-delevingne.org](http://cara-delevingne.org/gallery/)
+|CaraD|[cara-delevingne.com](http://www.cara-delevingne.com/photos/)
 |CharlizeT|[charlizecentral.com](http://charlizecentral.com/gallery/)
 |DeborahAW|[deborahannwoll.org](http://deborahannwoll.org/photos/)
 |DoutzenK|[doutzenkfanpage.com](http://www.doutzenkfanpage.com/gallery/)
+|EmilyD|[emilydidonatosource.com](https://emilydidonatosource.com/gallery/)
 |EmmaW|[iheartwatson.net](http://iheartwatson.net/gallery/)
 |EmmaW|[emmaw.net](http://emmaw.net/gallery/)
 |EmmaW|[emma-watson-fan.org](http://emma-watson-fan.org/gallery/)
@@ -60,6 +70,7 @@ List of supported Websites : 99 Total 07/06/2017
 |JulianneM|[julianne-moore.org](http://julianne-moore.org/photos/)
 |KatherynW|[k-winnick.com](http://k-winnick.com/photos/)
 |KayaS|[kaya-scodelario.com](http://kaya-scodelario.com/gallery/)
+|KatherunW|[katheryn-winnick.net](http://katheryn-winnick.net/gallery/)
 |KatherynW|[katheryn-winnick.org](http://katheryn-winnick.org/photos/)
 |KristenS|[kristenphotos.org](http://www.kristenphotos.org/)
 |KristenS|[kristensdaily.net](http://kristensdaily.net/gallery/)
@@ -89,7 +100,7 @@ List of supported Websites : 99 Total 07/06/2017
 |SelenaG|[selenapictures.org](http://selenapictures.org/)
 |ShaileneW|[shailene-woodley.org](http://shailene-woodley.org/gallery/)
 |SophieT|[sophieturner.org](http://sophieturner.org/gallery/)
-|SophieT|[sophieturnerfan.net](http://sophieturnerfan.net/gallery/)
+|SophieT|[sophie-turner.us](http://sophie-turner.us/gallery/)
 |TaylorS|[taylorpictures.net](http://www.taylorpictures.net/)
 |ToniC|[tonicollette.org](http://www.tonicollette.org/gallery/)
 |WillaH|[w-holland.org](http://w-holland.org/photos/)
